@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+gtts
+google-generativeai
+python-dotenv
+python-multipart
